@@ -56,6 +56,10 @@ the GitHub repository or contact the maintainer.
   belong to the family of generalized linear models and can be fitted by
   `glm()` from package stats. This includes in particular logit and probit
   models for modeling choice data and Poisson models for count data.
+  `r pkg("fastglm")` provides faster compiled fitting of GLMs (also usable
+  via `glm(method = fastglm_fit)`) and extends it to negative binomial,
+  hurdle, zero-inflated, ordered, and multinomial response models, with
+  optional bias reduction and support for very large data.
 - *Effects and marginal effects:*  Effects for typical values of regressors
   in GLMs and various other probabilistic regression models can be obtained
   and visualized using `r pkg("effects")`. Marginal effect tables and
