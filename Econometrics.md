@@ -196,7 +196,8 @@ overlap.
 - *Miscellaneous:* `r pkg("REndo")` fits linear models with endogenous
   regressor using various latent instrumental variable approaches. 
   `r pkg("SteinIV")` provides semi-parametric IV estimators, including JIVE and
-  SPS.
+  SPS. `r pkg("ivcheck")` tests the exclusion and monotonicity assumptions
+  behind LATE identification (Kitagawa, Mourifie-Wan, Frandsen-Lefgren-Leslie).
 
 #### Regression discontinuity design
 
@@ -372,6 +373,8 @@ overlap.
 - *Penn World Table:* `r pkg("pwt")` provides versions 5.6, 6.x, 7.x. Version
   8.x and 9.x data are available in `r pkg("pwt8")` and `r pkg("pwt9")`,
   respectively.
+- *Monetary policy shocks:* `r pkg("mpshock")` provides published monetary
+  policy shock series for the United States, United Kingdom, and Australia.
 - *Time series and forecasting data:* The packages `r pkg("expsmooth")`,
 `r pkg("fma")`, and `r pkg("Mcomp")` are data packages with time series data
   from the books "Forecasting with Exponential Smoothing: The State Space
@@ -419,7 +422,8 @@ overlap.
   package `r pkg("ineq")` provides some basic tools such as Lorenz curves,
   Pen's parade, the Gini coefficient, Herfindahl-Hirschman index and many more.
   `r pkg("wINEQ")` provides these and other inequality measures for weighted
-  data along with bootstrapping methods.
+  data along with bootstrapping methods. `r pkg("inequality")` adds subgroup
+  decompositions and poverty measures, also with weights and confidence intervals.
 - *Structural change:* R is particularly strong when dealing with structural
   changes and changepoints in parametric models, see `r pkg("strucchange")`
   and `r pkg("segmented")`.
