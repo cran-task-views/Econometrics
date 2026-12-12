@@ -385,6 +385,9 @@ overlap.
   data sets from the Panel Study of Income Dynamics (PSID).
 - World Bank data and statistics: The `r pkg("wbstats")` package provides
   programmatic access to the World Bank API.
+- *Federal Reserve Economic Data (FRED):* The `r pkg("fred")` package provides
+  access to the FRED API, including real-time and vintage data from ALFRED for
+  working with data revisions.
 
 
 ### Miscellaneous
